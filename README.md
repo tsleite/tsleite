@@ -20,6 +20,18 @@ Trabalho com monitoramento e confiabilidade de ambientes críticos. Meu foco é 
 - **Engenharia de confiabilidade** — SLI, SLO, SLA e análise de incidentes
 - **Administração e hardening** de Linux, Windows e FreeBSD
 
+## Mais recente
+
+<table>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/tsleite/zabbix-grafana-mcp"><b>zabbix-grafana-mcp</b></a><br>
+      <sub>Configs e notas para expor Zabbix 8.0 e Grafana a agentes LLM pelos MCP servers oficiais: token de privilégio mínimo, perfis só leitura e operador, TLS, AllowedIP, runbooks de triagem e um script que lista o que ficou exposto.</sub><br><br>
+      <code>Zabbix 8.0</code> <code>Grafana</code> <code>MCP</code> <code>Hardening</code>
+    </td>
+  </tr>
+</table>
+
 ## Projetos em destaque
 
 <table>
@@ -52,8 +64,14 @@ Trabalho com monitoramento e confiabilidade de ambientes críticos. Meu foco é 
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/tsleite/mtsl"><img src="https://raw.githubusercontent.com/tsleite/mtsl/main/apresentacao/mtsl-previa.jpg" alt="Prévia do mtsl" width="420"></a><br>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tsleite/zbx2telegram"><img src="https://raw.githubusercontent.com/tsleite/zbx2telegram/main/assets/telegram-preview.svg" alt="Alertas do zbx2telegram no Telegram" width="100%"></a><br>
+      <a href="https://github.com/tsleite/zbx2telegram"><b>zbx2telegram</b></a><br>
+      <sub>Alertas do Zabbix no Telegram com media type webhook nativo, sem script: severidade por cor, menções, tópicos e botões diretos para o Zabbix.</sub><br><br>
+      <code>Zabbix</code> <code>Telegram</code> <code>Webhook</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tsleite/mtsl"><img src="https://raw.githubusercontent.com/tsleite/mtsl/main/apresentacao/mtsl-previa.jpg" alt="Prévia do mtsl" width="100%"></a><br>
       <a href="https://github.com/tsleite/mtsl"><b>mtsl</b></a><br>
       <sub>Terminal, área de trabalho remota, SFTP, banco de dados, APIs e cofre de senhas numa janela só. Gratuito para Windows 10 e 11, sem conta e sem telemetria.</sub><br><br>
       <code>Windows</code> <code>SSH</code> <code>RDP</code> <code>SFTP</code>
