@@ -25,31 +25,43 @@ Trabalho com monitoramento e confiabilidade de ambientes críticos. Meu foco é 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/tsleite/mtsl"><b>mtsl</b></a><br>
-      <sub>Terminal, área de trabalho remota, SFTP, banco de dados, APIs e cofre de senhas numa janela só. Gratuito para Windows 10 e 11, sem conta e sem telemetria.</sub><br><br>
-      <code>Windows</code> <code>SSH</code> <code>RDP</code> <code>SFTP</code>
+      <a href="https://github.com/tsleite/zabbix-weblogic-selfhealing"><img src="https://raw.githubusercontent.com/tsleite/zabbix-weblogic-selfhealing/main/docs/img/grafana_dashboard.png" alt="Dashboard Grafana do self-healing WebLogic" width="100%"></a><br>
+      <a href="https://github.com/tsleite/zabbix-weblogic-selfhealing"><b>zabbix-weblogic-selfhealing</b></a><br>
+      <sub>Self-healing para Oracle WebLogic: o Zabbix detecta instâncias travadas e reinicia via WLST, com trilha de auditoria e dashboard no Grafana. Recuperação de 20–40 min para cerca de 2 min.</sub><br><br>
+      <code>Zabbix</code> <code>Python</code> <code>WebLogic</code>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/tsleite/zbx2teams"><img src="https://raw.githubusercontent.com/tsleite/zbx2teams/main/assets/cards-preview.svg" alt="Adaptive Cards do zbx2teams no Microsoft Teams" width="100%"></a><br>
       <a href="https://github.com/tsleite/zbx2teams"><b>zbx2teams</b></a><br>
-      <sub>Alertas do Zabbix no Microsoft Teams via Adaptive Cards, com a cor de severidade fiel à do Zabbix Server.</sub><br><br>
+      <sub>Alertas do Zabbix no Microsoft Teams via Adaptive Cards, com a cor de severidade fiel à do Zabbix Server. A cor comunica antes do texto.</sub><br><br>
       <code>Zabbix</code> <code>Microsoft Teams</code> <code>Shell</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/tsleite/zabbix-template-apache-airflow"><img src="https://raw.githubusercontent.com/tsleite/zabbix-template-apache-airflow/main/docs/img/architecture.png" alt="Arquitetura do monitoramento do Airflow pelo Zabbix" width="100%"></a><br>
       <a href="https://github.com/tsleite/zabbix-template-apache-airflow"><b>zabbix-template-apache-airflow</b></a><br>
       <sub>Monitoramento agentless do Apache Airflow pela REST API: descoberta de DAGs (LLD), health checks, triggers e dashboard no Grafana. Funciona com Cloud Composer, MWAA e Airflow 2.x.</sub><br><br>
       <code>Zabbix</code> <code>Grafana</code> <code>GCP</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/tsleite/zabbix-weblogic-selfhealing"><b>zabbix-weblogic-selfhealing</b></a><br>
-      <sub>Self-healing para Oracle WebLogic: o Zabbix detecta instâncias travadas e reinicia via WLST, com trilha de auditoria e dashboard no Grafana.</sub><br><br>
-      <code>Zabbix</code> <code>Python</code> <code>WebLogic</code>
+      <a href="https://github.com/tsleite/zabbix-ansible-automation-platform"><img src="https://raw.githubusercontent.com/tsleite/zabbix-ansible-automation-platform/main/docs/img/grafana_dashboard.png" alt="Dashboard Grafana dos jobs do Ansible Automation Platform" width="100%"></a><br>
+      <a href="https://github.com/tsleite/zabbix-ansible-automation-platform"><b>zabbix-ansible-automation-platform</b></a><br>
+      <sub>Cada job do Red Hat Ansible Automation Platform vira evento no Zabbix, com o stdout completo do playbook quando algo falha.</sub><br><br>
+      <code>Zabbix</code> <code>Python</code> <code>Grafana</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/tsleite/mtsl"><img src="https://raw.githubusercontent.com/tsleite/mtsl/main/apresentacao/mtsl-previa.jpg" alt="Prévia do mtsl" width="420"></a><br>
+      <a href="https://github.com/tsleite/mtsl"><b>mtsl</b></a><br>
+      <sub>Terminal, área de trabalho remota, SFTP, banco de dados, APIs e cofre de senhas numa janela só. Gratuito para Windows 10 e 11, sem conta e sem telemetria.</sub><br><br>
+      <code>Windows</code> <code>SSH</code> <code>RDP</code> <code>SFTP</code>
     </td>
   </tr>
 </table>
 
-<sub>Também: <a href="https://github.com/tsleite/zabbix-ansible-automation-platform">zabbix-ansible-automation-platform</a> — jobs do Red Hat Ansible Automation Platform monitorados no Zabbix, com o stdout completo do playbook quando algo falha.</sub>
+<sub>Imagens dos repositórios com dados fictícios ou sanitizados.</sub>
 
 ## Artigos recentes
 
