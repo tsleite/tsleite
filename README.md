@@ -1,64 +1,99 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Tiago Silva Leite — Site Reliability Engineer" width="100%">
+</picture>
 
-# Tiago Silva Leite
-
-### Site Reliability Engineer · Observabilidade · Automação
-
-**Monitoramento avançado e confiabilidade de ambientes críticos** — observabilidade orientada a dados para reduzir MTTR, aumentar resiliência e escalar operações de forma sustentável.
-
-<p>
-  <a href="https://www.linkedin.com/in/tsleite34" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://medium.com/@tsleite35" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
-  </a>
-  <a href="mailto:tsleite26@proton.me">
-    <img src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/>
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/tsleite34"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://medium.com/@tsleite35"><img src="https://img.shields.io/badge/Medium-1F2328?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="mailto:tsleite26@proton.me"><img src="https://img.shields.io/badge/E--mail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="E-mail"></a>
+  <a href="https://tsleite.github.io/mtsl/"><img src="https://img.shields.io/badge/mtsl-app-1a7f37?style=for-the-badge" alt="mtsl"></a>
 </p>
 
-</div>
+## Sobre
 
----
-
-## 🎯 Especialidades
+Trabalho com monitoramento e confiabilidade de ambientes críticos. Meu foco é transformar métrica em decisão: alerta que chega para quem precisa agir, dashboard que responde uma pergunta e automação que corrige o problema antes de virar incidente. A meta é sempre a mesma — **reduzir MTTR** e deixar a operação previsível.
 
 - **Observabilidade** de ambientes de missão crítica — métricas, alertas hierárquicos e dashboards acionáveis
-- **Automação** de rotinas operacionais e correções proativas (Shell, Python, PowerShell)
-- **Integração de sistemas via API** — Zabbix, Grafana, Teams, Telegram e plataformas de nuvem/CDN
-- **Engenharia de confiabilidade** — SLO, SLA, SLI e análise de incidentes
+- **Automação** de rotinas operacionais e correções proativas (self-healing) com Shell, Python e PowerShell
+- **Integração via API** — Zabbix, Grafana, Microsoft Teams, Telegram e plataformas de nuvem/CDN
+- **Engenharia de confiabilidade** — SLI, SLO, SLA e análise de incidentes
 - **Administração e hardening** de Linux, Windows e FreeBSD
 
----
+## Projetos em destaque
 
-## 🛠️ Stack
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tsleite/mtsl"><b>mtsl</b></a><br>
+      <sub>Terminal, área de trabalho remota, SFTP, banco de dados, APIs e cofre de senhas numa janela só. Gratuito para Windows 10 e 11, sem conta e sem telemetria.</sub><br><br>
+      <code>Windows</code> <code>SSH</code> <code>RDP</code> <code>SFTP</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tsleite/zbx2teams"><b>zbx2teams</b></a><br>
+      <sub>Alertas do Zabbix no Microsoft Teams via Adaptive Cards, com a cor de severidade fiel à do Zabbix Server.</sub><br><br>
+      <code>Zabbix</code> <code>Microsoft Teams</code> <code>Shell</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tsleite/zabbix-template-apache-airflow"><b>zabbix-template-apache-airflow</b></a><br>
+      <sub>Monitoramento agentless do Apache Airflow pela REST API: descoberta de DAGs (LLD), health checks, triggers e dashboard no Grafana. Funciona com Cloud Composer, MWAA e Airflow 2.x.</sub><br><br>
+      <code>Zabbix</code> <code>Grafana</code> <code>GCP</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tsleite/zabbix-weblogic-selfhealing"><b>zabbix-weblogic-selfhealing</b></a><br>
+      <sub>Self-healing para Oracle WebLogic: o Zabbix detecta instâncias travadas e reinicia via WLST, com trilha de auditoria e dashboard no Grafana.</sub><br><br>
+      <code>Zabbix</code> <code>Python</code> <code>WebLogic</code>
+    </td>
+  </tr>
+</table>
 
-**Observabilidade & Monitoramento**
+<sub>Também: <a href="https://github.com/tsleite/zabbix-ansible-automation-platform">zabbix-ansible-automation-platform</a> — jobs do Red Hat Ansible Automation Platform monitorados no Zabbix, com o stdout completo do playbook quando algo falha.</sub>
 
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/zabbix/zabbix-icon.svg" width="44" height="44" title="Zabbix" alt="Zabbix"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" width="44" height="44" title="Grafana" alt="Grafana"/>&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" width="44" height="44" title="Elastic Stack (ELK)" alt="Elastic"/>&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/datadoghq/datadoghq-icon.svg" width="44" height="44" title="Datadog" alt="Datadog"/>
-</p>
+## Artigos recentes
 
-**Automação & Integrações**
+<!-- BLOG-POST-LIST:START -->
+- [Monitorando Apache Airflow no Google Cloud com Zabbix: um case real na CERC](https://medium.com/@tsleite35/monitorando-apache-airflow-no-google-cloud-com-zabbix-um-case-real-na-cerc-36513a5b81ac)
+- [Observabilidade: Integração CDN Akamai e Zabbix](https://medium.com/@tsleite35/observabilidade-integra%C3%A7%C3%A3o-cdn-akamai-e-zabbix-d4337b26d689)
+- [Self-Healing na prática: restart automático de instâncias Oracle WebLogic com Zabbix](https://medium.com/@tsleite35/self-healing-na-pr%C3%A1tica-restart-autom%C3%A1tico-de-inst%C3%A2ncias-oracle-weblogic-com-zabbix-f7a16fbcf916)
+- [Monitorando o Red Hat Ansible Automation Platform com Zabbix: uma integração real, em produção](https://medium.com/@tsleite35/monitorando-o-red-hat-ansible-automation-platform-com-zabbix-uma-integra%C3%A7%C3%A3o-real-em-produ%C3%A7%C3%A3o-058cd1cb963a)
+- [Zabbix na Iguá Saneamento: Revolucionando a visibilidade e a eficiência operacional](https://medium.com/@tsleite35/zabbix-na-igu%C3%A1-saneamento-revolucionando-a-visibilidade-e-a-efici%C3%AAncia-operacional-8e360cd09ff9)
+<!-- BLOG-POST-LIST:END -->
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="44" height="44" title="Shell Script" alt="Bash"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="44" height="44" title="Python" alt="Python"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="44" height="44" title="PowerShell" alt="PowerShell"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" width="44" height="44" title="Ansible" alt="Ansible"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="44" height="44" title="Git" alt="Git"/>
-</p>
+<sub>➜ <a href="https://medium.com/@tsleite35">Todos os artigos no Medium</a></sub>
 
-**Infraestrutura & Sistemas**
+## Stack
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="44" height="44" title="Linux" alt="Linux"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" width="44" height="44" title="Windows" alt="Windows"/>&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/freebsd/freebsd-icon.svg" width="44" height="44" title="FreeBSD" alt="FreeBSD"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="44" height="44" title="Docker" alt="Docker"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="44" height="44" title="MySQL" alt="MySQL"/>
-</p>
+<table>
+  <tr>
+    <td><sub><b>Observabilidade</b></sub></td>
+    <td>
+      <img src="https://www.vectorlogo.zone/logos/zabbix/zabbix-icon.svg" width="36" height="36" title="Zabbix" alt="Zabbix">&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" width="36" height="36" title="Grafana" alt="Grafana">&nbsp;
+      <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" width="36" height="36" title="Elastic Stack" alt="Elastic Stack">&nbsp;
+      <img src="https://www.vectorlogo.zone/logos/datadoghq/datadoghq-icon.svg" width="36" height="36" title="Datadog" alt="Datadog">
+    </td>
+  </tr>
+  <tr>
+    <td><sub><b>Automação</b></sub></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="36" height="36" title="Shell Script" alt="Shell Script">&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" height="36" title="Python" alt="Python">&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="36" height="36" title="PowerShell" alt="PowerShell">&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" height="36" title="Git" alt="Git">
+    </td>
+  </tr>
+  <tr>
+    <td><sub><b>Infraestrutura</b></sub></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="36" height="36" title="Linux" alt="Linux">&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rockylinux/rockylinux-original.svg" width="36" height="36" title="Rocky Linux" alt="Rocky Linux">&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows11/windows11-original.svg" width="36" height="36" title="Windows" alt="Windows">&nbsp;
+      <img src="https://www.vectorlogo.zone/logos/freebsd/freebsd-icon.svg" width="36" height="36" title="FreeBSD" alt="FreeBSD">&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="36" height="36" title="Docker" alt="Docker">&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="36" height="36" title="Nginx" alt="Nginx">&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="36" height="36" title="MySQL" alt="MySQL">
+    </td>
+  </tr>
+</table>
