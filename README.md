@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tsleite34"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/tsleite35"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://medium.com/@tsleite35"><img src="https://img.shields.io/badge/Medium-1F2328?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="mailto:tsleite26@proton.me"><img src="https://img.shields.io/badge/E--mail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="E-mail"></a>
   <a href="https://tsleite.github.io/mtsl/"><img src="https://img.shields.io/badge/mtsl-app-1a7f37?style=for-the-badge" alt="mtsl"></a>
