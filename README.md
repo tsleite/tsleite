@@ -72,13 +72,13 @@ Trabalho com monitoramento e confiabilidade de ambientes críticos. Meu foco é 
       <img src="https://www.vectorlogo.zone/logos/zabbix/zabbix-icon.svg" width="36" height="36" title="Zabbix" alt="Zabbix">&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" width="36" height="36" title="Grafana" alt="Grafana">&nbsp;
       <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" width="36" height="36" title="Elastic Stack" alt="Elastic Stack">&nbsp;
-      <img src="https://www.vectorlogo.zone/logos/datadoghq/datadoghq-icon.svg" width="36" height="36" title="Datadog" alt="Datadog">
+      <img src="https://cdn.simpleicons.org/datadog/7B4FD1" width="36" height="36" title="Datadog" alt="Datadog">
     </td>
   </tr>
   <tr>
     <td><sub><b>Automação</b></sub></td>
     <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="36" height="36" title="Shell Script" alt="Shell Script">&nbsp;
+      <img src="https://cdn.simpleicons.org/gnubash/4EAA25" width="36" height="36" title="Shell Script" alt="Shell Script">&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" height="36" title="Python" alt="Python">&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="36" height="36" title="PowerShell" alt="PowerShell">&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" height="36" title="Git" alt="Git">
@@ -92,8 +92,8 @@ Trabalho com monitoramento e confiabilidade de ambientes críticos. Meu foco é 
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows11/windows11-original.svg" width="36" height="36" title="Windows" alt="Windows">&nbsp;
       <img src="https://www.vectorlogo.zone/logos/freebsd/freebsd-icon.svg" width="36" height="36" title="FreeBSD" alt="FreeBSD">&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="36" height="36" title="Docker" alt="Docker">&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="36" height="36" title="Nginx" alt="Nginx">&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="36" height="36" title="MySQL" alt="MySQL">
+      <img src="https://cdn.simpleicons.org/nginx/009639" width="36" height="36" title="Nginx" alt="Nginx">&nbsp;
+      <img src="https://cdn.simpleicons.org/mysql/4479A1" width="36" height="36" title="MySQL" alt="MySQL">
     </td>
   </tr>
 </table>
