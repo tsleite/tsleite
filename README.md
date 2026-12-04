@@ -84,11 +84,11 @@ Trabalho com monitoramento e confiabilidade de ambientes críticos. Meu foco é 
 ## Artigos recentes
 
 <!-- BLOG-POST-LIST:START -->
+- [MCP no Zabbix 8.0 e no Grafana: o que vem liberado por padrão e como eu fecharia antes de usar](https://medium.com/@tsleite35/mcp-no-zabbix-8-0-e-no-grafana-o-que-vem-liberado-por-padr%C3%A3o-e-como-eu-fecharia-antes-de-usar-cb63205f04f4?source=rss-43ccafa4bbca------2)
 - [Monitorando Apache Airflow no Google Cloud com Zabbix: um case real na CERC](https://medium.com/@tsleite35/monitorando-apache-airflow-no-google-cloud-com-zabbix-um-case-real-na-cerc-36513a5b81ac?source=rss-43ccafa4bbca------2)
 - [Observabilidade: Integração CDN Akamai e Zabbix](https://medium.com/@tsleite35/observabilidade-integra%C3%A7%C3%A3o-cdn-akamai-e-zabbix-d4337b26d689?source=rss-43ccafa4bbca------2)
 - [Self-Healing na prática: restart automático de instâncias Oracle WebLogic com Zabbix](https://medium.com/@tsleite35/self-healing-na-pr%C3%A1tica-restart-autom%C3%A1tico-de-inst%C3%A2ncias-oracle-weblogic-com-zabbix-f7a16fbcf916?source=rss-43ccafa4bbca------2)
 - [Monitorando o Red Hat Ansible Automation Platform com Zabbix: uma integração real, em produção](https://medium.com/@tsleite35/monitorando-o-red-hat-ansible-automation-platform-com-zabbix-uma-integra%C3%A7%C3%A3o-real-em-produ%C3%A7%C3%A3o-058cd1cb963a?source=rss-43ccafa4bbca------2)
-- [Zabbix na Iguá Saneamento: Revolucionando a visibilidade e a eficiência operacional](https://medium.com/@tsleite35/zabbix-na-igu%C3%A1-saneamento-revolucionando-a-visibilidade-e-a-efici%C3%AAncia-operacional-8e360cd09ff9?source=rss-43ccafa4bbca------2)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>➜ <a href="https://medium.com/@tsleite35">Todos os artigos no Medium</a></sub>
